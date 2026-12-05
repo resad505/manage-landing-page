@@ -117,54 +117,102 @@
       </header>
 
       <main id="main-content">
-        <section class="container" aria-labelledby="hero-title">
-          <img src="images/illustration-intro.svg" alt="statistics" />
-          <h1 id="hero-title">
-            Bring everyone together to build better products.
-          </h1>
-          <p>
-            Manage makes it simple for software teams to plan day-to-day tasks
-            while keeping the larger team goals in view.
-          </p>
-          <button type="button">Get Started</button>
+        <section
+          class="relative flex md:flex-row-reverse flex-col justify-between gap-4 pb-16 container"
+          aria-labelledby="hero-title"
+        >
+          <img
+            src="images/bg-tablet-pattern.svg"
+            alt=""
+            aria-hidden="true"
+            class="-top-24 md:-top-36 -right-24 md:-right-36 -z-10 absolute w-112.5 md:w-187.5 pointer-events-none"
+          />
+          <div class="md:w-1/2">
+            <img
+              src="images/illustration-intro.svg"
+              alt="statistics"
+              class="w-full"
+              alt=""
+            />
+          </div>
+          <div class="md:w-1/2">
+            <div class="md:p-4">
+              <h1
+                class="md:w-3/4 font-bold text-blue-950 text-4xl md:text-5xl md:text-left text-center leading-tight"
+                id="hero-title"
+              >
+                Bring everyone together to build better products.
+              </h1>
+            </div>
+            <div class="flex justify-center items-center md:p-4">
+              <p
+                class="text-grayish-blue text-base md:text-lg md:text-left text-center leading-relaxed"
+              >
+                Manage makes it simple for software teams to plan day-to-day
+                tasks while keeping the larger team goals in view.
+              </p>
+            </div>
+            <div class="flex justify-center md:justify-start items-center p-4">
+              <button class="btn-primary" type="button">Get Started</button>
+            </div>
+          </div>
         </section>
-        <section class="container" aria-labelledby="features-title">
-          <h2 id="features-title">What’s different about Manage?</h2>
-          <p>
-            Manage provides all the functionality your team needs, without the
-            complexity. Our software is tailor-made for modern digital product
-            teams.
-          </p>
-          <ol>
-            <li>
-              <span aria-hidden="true">01</span>
-              <h3>Track company-wide progress</h3>
-              <p>
-                See how your day-to-day tasks fit into the wider vision. Go from
-                tracking progress at the milestone level all the way done to the
-                smallest of details. Never lose sight of the bigger picture
-                again.
-              </p>
-            </li>
-            <li>
-              <span aria-hidden="true">02</span>
-              <h3>Advanced built-in reports</h3>
-              <p>
-                Set internal delivery estimates and track progress toward
-                company goals. Our customisable dashboard helps you build out
-                the reports you need to keep key stakeholders informed.
-              </p>
-            </li>
-            <li>
-              <span aria-hidden="true">03</span>
-              <h3>Everything you need in one place</h3>
-              <p>
-                Stop jumping from one service to another to communicate, store
-                files, track tasks and share documents. Manage offers an
-                all-in-one team productivity solution.
-              </p>
-            </li>
-          </ol>
+        <section class="p-4 container" aria-labelledby="features-title">
+          <div
+            class="flex flex-col justify-center items-center p-4 text-blue-950 text-center"
+          >
+            <h2 id="features-title" class="p-4 font-bold text-2xl">
+              What’s different about Manage?
+            </h2>
+            <p>
+              Manage provides all the functionality your team needs, without the
+              complexity. Our software is tailor-made for modern digital product
+              teams.
+            </p>
+          </div>
+          <div>
+            <ol>
+              <li class="p-4">
+                <div
+                  class="flex justify-center items-center bg-grayish-blue rounded-full w-full text-center"
+                >
+                  <h3
+                    class="flex justify-center items-center rounded-full w-full font-bold text-base text-center"
+                  >
+                    <span
+                      class="flex justify-center items-center p-4 btn-primary"
+                      aria-hidden="true"
+                      >01</span
+                    >Track company-wide progress
+                  </h3>
+                </div>
+                <p>
+                  See how your day-to-day tasks fit into the wider vision. Go
+                  from tracking progress at the milestone level all the way done
+                  to the smallest of details. Never lose sight of the bigger
+                  picture again.
+                </p>
+              </li>
+              <li class="p-4">
+                <span aria-hidden="true">02</span>
+                <h3>Advanced built-in reports</h3>
+                <p>
+                  Set internal delivery estimates and track progress toward
+                  company goals. Our customisable dashboard helps you build out
+                  the reports you need to keep key stakeholders informed.
+                </p>
+              </li>
+              <li class="p-4">
+                <span aria-hidden="true">03</span>
+                <h3>Everything you need in one place</h3>
+                <p>
+                  Stop jumping from one service to another to communicate, store
+                  files, track tasks and share documents. Manage offers an
+                  all-in-one team productivity solution.
+                </p>
+              </li>
+            </ol>
+          </div>
         </section>
         <section
           id="testimonials"
